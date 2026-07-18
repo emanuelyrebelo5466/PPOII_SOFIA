@@ -1,0 +1,194 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f8f9fc;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 1rem;
+}
+
+.login-container{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box{
+    width: min(100%, 28rem);
+    background: white;
+    border-radius: 1rem;
+    padding: 2rem;
+    box-shadow: 0 0.25rem 1rem rgba(0,0,0,.08);
+}
+
+.logo{
+    width: 4rem;
+    height: 4rem;
+    margin: 0 auto 1.5rem;
+
+    background: #2563eb;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+
+    font-size: 1.5rem;
+}
+
+h1{
+    text-align: center;
+    font-size: clamp(1.8rem, 4vw, 2.4rem);
+    margin-bottom: .8rem;
+}
+
+.subtitle{
+    text-align: center;
+    color: #6b7280;
+    margin-bottom: 2rem;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+}
+
+label{
+    margin-bottom: .5rem;
+    font-size: .9rem;
+    font-weight: 600;
+}
+
+.input-group{
+    position: relative;
+    margin-bottom: 1rem;
+}
+
+.input-group i:first-child{
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #9ca3af;
+}
+
+.input-group input{
+    width: 100%;
+    padding: .95rem 3rem .95rem 2.8rem;
+    border: .0625rem solid #d1d5db;
+    border-radius: .5rem;
+    font-size: 1rem;
+}
+
+.input-group input:focus{
+    outline: none;
+    border-color: #2563eb;
+}
+
+.show-password{
+    position: absolute;
+    right: .8rem;
+    top: 50%;
+    transform: translateY(-50%);
+
+    background: none;
+    border: none;
+    cursor: pointer;
+
+    color: #9ca3af;
+    font-size: 1rem;
+}
+
+.options{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    gap: 1rem;
+}
+
+.remember{
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    font-weight: normal;
+    margin: 0;
+}
+
+.remember input{
+    width: auto;
+}
+
+.forgot{
+    color: #2563eb;
+    text-decoration: none;
+    font-size: .9rem;
+}
+
+.login-btn{
+    width: 100%;
+    border: none;
+    background: #2563eb;
+    color: white;
+    padding: 1rem;
+    border-radius: .5rem;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.login-btn:hover{
+    background: #1d4ed8;
+}
+
+.register{
+    text-align: center;
+    margin-top: 1.5rem;
+    color: #6b7280;
+}
+
+.register a{
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.divider{
+    width: 100%;
+    height: .0625rem;
+    background: #e5e7eb;
+    margin: 2rem 0 1rem;
+}
+
+.ods{
+    text-align: center;
+    color: #9ca3af;
+    font-size: .75rem;
+}
+
+@media (max-width: 30rem){
+
+    .login-box{
+        padding: 1.5rem;
+    }
+
+    .options{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    h1{
+        font-size: 1.8rem;
+    }
+}

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Análise de Fluxo Urbano</title>
+
+    <link rel="stylesheet" href="main.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <main class="login-container">
+
+        <section class="login-box">
+
+            <div class="logo">
+                <i class="fa-solid fa-lock"></i>
+            </div>
+
+            <h1>Sistema de Análise de Fluxo Urbano</h1>
+
+            <p class="subtitle">
+                Faça login para continuar
+            </p>
+            
+            <form onsubmit="login(event)">
+
+                <label for="email">E-mail</label>
+
+                <div class="input-group">
+                    <i class="fa-regular fa-envelope"></i>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="seu@email.com"
+                    >
+                </div>
+
+                <label for="senha">Senha</label>
+
+                <div class="input-group">
+                    <i class="fa-solid fa-lock"></i>
+
+                    <input
+                        type="password"
+                        id="senha"
+                        placeholder="••••••••"
+                    >
+
+                    <button
+                        type="button"
+                        class="show-password"
+                        onclick="togglePassword()"
+                    >
+                        <i class="fa-regular fa-eye"></i>
+                    </button>
+                </div>
+
+                <div class="options">
+
+                    <label class="remember">
+                        <input type="checkbox">
+                        Lembrar-me
+                    </label>
+
+                    <a href="#" class="forgot">
+                        Esqueceu a senha?
+                    </a>
+
+                </div>
+
+                <button class="login-btn" type="submit">
+                    Entrar
+                </button>
+
+            </form>
+
+            <p class="register">
+            Não tem uma conta?
+             <a href="cadastro.html">Cadastre-se</a>
+            </p>
+
+            <div class="divider"></div>
+
+            <p class="ods">
+                Sistema alinhado aos ODS 11, 09, 13, 3 e 10 da ONU
+            </p>
+
+        </section>
+
+    </main>
+
+    <script>
+        function login(event){
+
+            event.preventDefault();
+
+            const email = document.getElementById("email").value;
+            const senha = document.getElementById("senha").value;
+            const usuario =
+            JSON.parse(localStorage.getItem("usuario"));
+
+        if(!usuario){
+        alert("Nenhum usuário cadastrado.");
+        return;
+    }
+
+        if(
+        email === usuario.email &&
+        senha === usuario.senha
+    ){
+        alert("Login realizado com sucesso!");
+
+        window.location.href = "paginaPrincipal.html";
+   
+         }else{
+      alert("E-mail ou senha incorretos.");
+    }
+}
+
+    function togglePassword(){
+
+        const senha = document.getElementById("senha");
+
+        if(senha.type === "password"){
+        senha.type = "text";
+
+        }else{
+        senha.type = "password";
+    }
+}
+        </script>
+
+    </body>
+</html>

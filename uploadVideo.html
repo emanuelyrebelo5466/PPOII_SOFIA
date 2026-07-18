@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload de Vídeo</title>
+
+    <link rel="stylesheet" href="uploadVideo.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<header class="topbar">
+
+    <a href="paginaPrincipal.html" class="back">
+        <i class="fa-solid fa-arrow-left"></i>
+        Voltar ao Dashboard
+    </a>
+
+</header>
+
+<main class="container">
+
+    <h1>Upload de Vídeo para Análise</h1>
+
+    <p class="subtitle">
+        Envie vídeos de vias urbanas para análise automatizada de fluxo
+    </p>
+
+    <div class="upload-box">
+
+        <label for="video" class="upload-area">
+
+            <i class="fa-solid fa-video"></i>
+
+            <h3>Clique para selecionar um vídeo</h3>
+
+            <p>Formatos aceitos: MP4, AVI, MOV (máx. 500MB)</p>
+
+        </label>
+
+        <input
+            type="file"
+            id="video"
+            accept=".mp4,.avi,.mov"
+            hidden>
+
+    </div>
+
+    <div class="requirements">
+
+        <h3>Requisitos do Vídeo:</h3>
+
+        <ul>
+            <li>Ângulo de câmera fixo e estável</li>
+            <li>Boa iluminação e visibilidade</li>
+            <li>Enquadramento completo da via</li>
+            <li>Duração mínima de 5 minutos recomendada</li>
+        </ul>
+
+    </div>
+
+</main>
+
+<script>
+
+const input = document.getElementById("video");
+
+input.addEventListener("change", function(){
+
+    if(this.files.length > 0){
+
+        alert("Vídeo selecionado: " + this.files[0].name);
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>

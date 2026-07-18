@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Configuração das Linhas de Contagem</title>
+
+    <link rel="stylesheet" href="canvas.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header class="topbar">
+
+        <a href="uploadVideo.html" class="back-btn">
+
+            <i class="fa-solid fa-arrow-left"></i>
+
+            Voltar
+
+        </a>
+
+        <h2>Configuração das Linhas de Contagem</h2>
+
+    </header>
+
+    <main class="container">
+
+        <section class="video-area">
+
+            <input
+                type="file"
+                id="videoInput"
+                accept="video/mp4,video/avi,video/mov">
+
+            <canvas
+                id="canvas"
+                width="1100"
+                height="620">
+            </canvas>
+
+        </section>
+
+        <section class="controls">
+
+            <button id="btnAdicionar">
+
+                <i class="fa-solid fa-plus"></i>
+
+                Adicionar Linha
+
+            </button>
+
+            <button id="btnRemover">
+
+                <i class="fa-solid fa-trash"></i>
+
+                Remover Última Linha
+
+            </button>
+
+            <button id="btnSalvar">
+
+                <i class="fa-solid fa-floppy-disk"></i>
+
+                Salvar Configuração
+
+            </button>
+
+        </section>
+
+        <section class="info">
+
+            <h3>Instruções</h3>
+
+            <ul>
+
+                <li>As duas primeiras linhas já são criadas automaticamente.</li>
+
+                <li>Arraste as bolinhas para posicionar as linhas.</li>
+
+                <li>É possível adicionar até quatro linhas.</li>
+
+                <li>Cada linha contará os ciclistas que cruzarem sua posição.</li>
+
+                <li>Após finalizar, clique em <strong>Salvar Configuração</strong>.</li>
+
+            </ul>
+
+        </section>
+
+    </main>
+
+    <video
+        id="video"
+        hidden
+        muted>
+    </video>
+
+    <script src="canvas.js"></script>
+
+</body>
+</html>
